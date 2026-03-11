@@ -1,0 +1,137 @@
+C:\Users\Emre Berk\Desktop\NLP\POS\bin\Debug\POS.exe.config
+C:\Users\Emre Berk\Desktop\NLP\POS\obj\Debug\POS.csprojResolveAssemblyReference.cache
+C:\Users\Emre Berk\Desktop\NLP\POS\obj\Debug\POS.FrmMain.resources
+C:\Users\Emre Berk\Desktop\NLP\POS\obj\Debug\POS.Properties.Resources.resources
+C:\Users\Emre Berk\Desktop\NLP\POS\obj\Debug\POS.csproj.GenerateResource.Cache
+C:\Users\Emre Berk\Desktop\NLP\POS\bin\Debug\POS.exe
+C:\Users\Emre Berk\Desktop\NLP\POS\bin\Debug\POS.pdb
+C:\Users\Emre Berk\Desktop\NLP\POS\bin\Debug\MySql.Data.dll
+C:\Users\Emre Berk\Desktop\NLP\POS\obj\Debug\POS.exe
+C:\Users\Emre Berk\Desktop\NLP\POS\obj\Debug\POS.pdb
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\POS.exe.config
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\obj\Debug\POS.exe
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\obj\Debug\POS.pdb
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\obj\Debug\POS.csprojResolveAssemblyReference.cache
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\obj\Debug\POS.FrmMain.resources
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\obj\Debug\POS.Properties.Resources.resources
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\obj\Debug\POS.csproj.GenerateResource.Cache
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\POS.exe
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\POS.pdb
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\ejml-0.23.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.AWT.WinForms.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Beans.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Charsets.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Cldrdata.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Corba.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Core.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Jdbc.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Localedata.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Management.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Media.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Misc.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Naming.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Nashorn.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Remoting.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Security.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.SwingAWT.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Text.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Tools.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Util.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.API.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Bind.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Crypto.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Parse.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Transform.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.WebServices.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.XPath.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.Runtime.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\IKVM.Runtime.JNI.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\MySql.Data.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\slf4j-api.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\BİRLEŞTİR\NLP_FORM\POS\bin\Debug\stanford-parser.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\POS.exe.config
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\obj\Debug\POS.exe
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\obj\Debug\POS.pdb
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\POS.exe
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\POS.pdb
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\ejml-0.23.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.AWT.WinForms.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Beans.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Charsets.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Cldrdata.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Corba.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Core.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Jdbc.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Localedata.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Management.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Media.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Misc.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Naming.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Nashorn.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Remoting.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Security.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.SwingAWT.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Text.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Tools.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Util.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.API.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Bind.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Crypto.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Parse.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Transform.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.WebServices.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.XPath.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.Runtime.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\IKVM.Runtime.JNI.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\MySql.Data.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\slf4j-api.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\stanford-parser.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\obj\Debug\POS.FrmMain.resources
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\obj\Debug\POS.Properties.Resources.resources
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\obj\Debug\POS.csproj.GenerateResource.Cache
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\obj\Debug\POS.csprojResolveAssemblyReference.cache
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\POSParser.dll
+C:\Users\Emre Berk\Desktop\Documents\NLP-DOĞAL DİL İŞLEME\PROJE\NLP_FORM\POS\bin\Debug\POSParser.pdb
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\POS.exe.config
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\obj\Debug\POS.exe
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\obj\Debug\POS.pdb
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\POS.exe
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\POS.pdb
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\ejml-0.23.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.AWT.WinForms.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Beans.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Charsets.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Cldrdata.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Corba.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Core.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Jdbc.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Localedata.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Management.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Media.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Misc.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Naming.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Nashorn.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Remoting.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Security.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.SwingAWT.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Text.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Tools.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.Util.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.API.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Bind.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Crypto.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Parse.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.Transform.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.WebServices.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.OpenJDK.XML.XPath.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.Runtime.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\IKVM.Runtime.JNI.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\POSParser.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\slf4j-api.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\stanford-parser.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\MySql.Data.dll
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\bin\Debug\POSParser.pdb
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\obj\Debug\POS.csprojResolveAssemblyReference.cache
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\obj\Debug\POS.FrmMain.resources
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\obj\Debug\POS.Properties.Resources.resources
+C:\Users\fatma\Desktop\Information System Sunum\UMLGeneratorV1.0\NLP_FORM\POS\obj\Debug\POS.csproj.GenerateResource.Cache

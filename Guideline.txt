@@ -1,0 +1,1 @@
+Run the executable file pos.exe and select and load the text file containing the requirements. By clicking the button on the form, you will receive the result as a text file (not a graphic).
